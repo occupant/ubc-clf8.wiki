@@ -1,4 +1,4 @@
-Welcome to the ubc-clf8 wiki!
+# Welcome to the ubc-clf8 wiki!
 
 ## Continuous integration and testing
 * Travis CI for testing install and gulp tasks
