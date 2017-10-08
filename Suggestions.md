@@ -5,8 +5,10 @@ File scoped variables in SCSS files will accomplish two things.
 2. Adjustment of a global variable can be easily interrupted if the downstream effects are undesirable.
 ### Example:
 
-`$accordion-background-color: $primary-brand-color;`
-
+      $accordion-background-color: $primary-brand-color;
+      
+      .....
+      
       .accordion {
         background-color: $accordion-background-color;
       }
