@@ -2,7 +2,7 @@
 
 ## Continuous integration and testing
 * Travis CI for testing install and gulp tasks
-* Snyk for node.js dependancy security tests
+* Snyk for node.js dependancy security tests (could be replaced with a service like David)
 
 ## npm modules
 * gulp - task runner
