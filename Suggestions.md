@@ -6,7 +6,9 @@ File scoped variables in SCSS files will accomplish two things.
 ### Example:
 
 `$accordion-background-color: $primary-brand-color;`
+
 instead of
-    .accordion {
+
+      .accordion {
       background-color: $primary-brand-color;
-    }
+      }
