@@ -1,4 +1,6 @@
-MATERIAL DESIGN (web)
+### MATERIAL DESIGN (web)
+[Components](https://material.io/components/web/catalog/)
+
 ```
 animation
 auto-init
@@ -32,7 +34,8 @@ toolbar
 typography
 ```
 
-FABRIC Office UI (web)
+###FABRIC Office UI (react)
+[React Components](https://developer.microsoft.com/en-us/fabric#/components)
 ```
 _Animation.RTL.scss
 _Animation.scss
@@ -73,7 +76,8 @@ variables
     _ZIndex.Variables.scss
 ```
 
-BOOTSTRAP 4
+### BOOTSTRAP 4
+[Components and layout](https://getbootstrap.com/docs/4.0/getting-started/introduction/)
 ```
 mixins
     _alert.scss
