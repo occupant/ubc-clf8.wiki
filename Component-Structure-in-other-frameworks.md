@@ -1,5 +1,5 @@
 ### MATERIAL DESIGN (web)
-[Components](https://material.io/components/web/catalog/)
+[Components and Layout](https://material.io/components/web/catalog/)
 
 ```
 animation
@@ -34,8 +34,8 @@ toolbar
 typography
 ```
 
-###FABRIC Office UI (react)
-[React Components](https://developer.microsoft.com/en-us/fabric#/components)
+### FABRIC Office UI (react)
+[React Components and Layout](https://developer.microsoft.com/en-us/fabric#/components)
 ```
 _Animation.RTL.scss
 _Animation.scss
