@@ -1,0 +1,163 @@
+MATERIAL DESIGN (web)
+```
+animation
+auto-init
+base
+button
+card
+checkbox
+dialog
+drawer
+elevation
+fab
+form-field
+grid-list
+icon-toggle
+layout-grid
+linear-progress
+list
+menu
+radio
+ripple
+rtl
+select
+selection-control
+slider
+snackbar
+switch
+tabs
+textfield
+theme
+toolbar
+typography
+```
+
+FABRIC Office UI (web)
+```
+_Animation.RTL.scss
+_Animation.scss
+_BrandIcon.scss
+_Color.scss
+_Font.Definitions.scss
+_Font.scss
+_Grid.scss
+_Icon.Definitions.scss
+_Icon.RTL.scss
+_Icon.scss
+_References.scss
+_Responsive.scss
+_Utility.scss
+_Wrapper.scss
+Fabric.RTL.scss
+Fabric.Scoped.scss
+Fabric.scss
+mixins
+    _Animation.Mixins.scss
+    _BrandIcon.Mixins.scss
+    _Color.Mixins.scss
+    _Directionality.Mixins.scss
+    _Font.Mixins.scss
+    _General.Mixins.scss
+    _Grid.Mixins.scss
+    _Icon.Mixins.scss
+    _Responsive.Mixins.scss
+    _ScopedStyles.Mixins.scss
+variables
+    _Animation.Variables.scss
+    _BrandIcon.Variables.scss
+    _Color.Variables.scss
+    _Font.Variables.scss
+    _General.Variables.scss
+    _Icon.Variables.scss
+    _Responsive.Variables.scss
+    _ZIndex.Variables.scss
+```
+
+BOOTSTRAP 4
+```
+mixins
+    _alert.scss
+    _background-variant.scss
+    _badge.scss
+    _border-radius.scss
+    _box-shadow.scss
+    _breakpoints.scss
+    _buttons.scss
+    _caret.scss
+    _clearfix.scss
+    _float.scss
+    _forms.scss
+    _gradients.scss
+    _grid-framework.scss
+    _grid.scss
+    _hover.scss
+    _image.scss
+    _list-group.scss
+    _lists.scss
+    _nav-divider.scss
+    _navbar-align.scss
+    _pagination.scss
+    _reset-text.scss
+    _resize.scss
+    _screen-reader.scss
+    _size.scss
+    _table-row.scss
+    _text-emphasis.scss
+    _text-hide.scss
+    _text-truncate.scss
+    _transition.scss
+    _visibility.scss
+utilities
+    _align.scss
+    _background.scss
+    _borders.scss
+    _clearfix.scss
+    _display.scss
+    _embed.scss
+    _flex.scss
+    _float.scss
+    _position.scss
+    _screenreaders.scss
+    _sizing.scss
+    _spacing.scss
+    _text.scss
+    _visibility.scss
+_alert.scss
+_badge.scss
+_breadcrumb.scss
+_button-group.scss
+_buttons.scss
+_card.scss
+_carousel.scss
+_close.scss
+_code.scss
+_custom-forms.scss
+_dropdown.scss
+_forms.scss
+_functions.scss
+_grid.scss
+_images.scss
+_input-group.scss
+_jumbotron.scss
+_list-group.scss
+_media.scss
+_mixins.scss
+_modal.scss
+_nav.scss
+_navbar.scss
+_pagination.scss
+_popover.scss
+_print.scss
+_progress.scss
+_reboot.scss
+_root.scss
+_tables.scss
+_tooltip.scss
+_transitions.scss
+_type.scss
+_utilities.scss
+_variables.scss
+bootstrap-grid.scss
+bootstrap-reboot.scss
+bootstrap.scss
+```
